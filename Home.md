@@ -8,7 +8,7 @@ The Diamond Monster 3D card is a 3Dfx Voodoo 1.
 
 The Voodoo 1 normally comes with 4MB of RAM in total - 2MB for each of the main chip on the card - FBI (frame buffer interface) and TMU (texture mapping unit).
 
-However, according to 3Dfx documentation, these chips support more RAM than just 2MB. Expecially for the FBI, 2MB and 4MB means big differences in capabilities, including higher resolution (800x600x16bit) with hardware-accelerated depth-buffering. Therefore, it makes sense to mod the card for the better.
+However, according to 3Dfx documentation, these chips support more than just 2MB of RAM. Expecially for the FBI, 2MB and 4MB means differences in capabilities, including higher resolution (800x600x16bit) with hardware-accelerated depth-buffering. Therefore, it makes sense to mod the card for the better.
 
 <img src="https://github.com/jeffqchen/Diamond-Monster-3D-VRAM-Expansion/assets/25773768/79b56bfa-d721-4157-8559-4019badfd301" width=600>
 
@@ -18,7 +18,7 @@ Thanks to BitsUndBolts, Voodoo 1 cards with socket-spacing RAM chips can be modd
 
 <img width="600" src="https://github.com/jeffqchen/Diamond-Monster-3D-VRAM-Expansion/assets/25773768/b01b0e8b-c419-4c95-bd59-a764ce6469fb">
 
-On the Diamond card, the FBI RAM chips were spaced too close to each others. The TMU chips also appear to be spaced slightly closer than the socketable one. Luckily, pin definition on the 3Dfx chips were the same. So I only had to design a solution to lead the signals off of the main board and interface with expansion RAM modules.
+However, on the Diamond card, the FBI RAM chips were spaced too close to each others. The TMU chips also appear to be spaced slightly closer than the socketable one. Luckily, pin definition on the 3Dfx chips were the same. So I only had to design a solution to lead the signals off of the main board and interface with expansion RAM modules.
 
 -----------
 
